@@ -10,7 +10,7 @@ void firstNonRepeating(string str) {
         q.push(ch);
         count[ch - 'a']++;
         while (!q.empty() && count[q.front() - 'a'] > 1) {
-            q.pop();  // Step 6: pop if frequency > 1
+            q.pop();  
         }
         if (!q.empty()) {
             cout << q.front() << " ";
@@ -24,4 +24,5 @@ int main() {
     string input = "aabc";   
     firstNonRepeating(input);
     return 0;
+
 }
